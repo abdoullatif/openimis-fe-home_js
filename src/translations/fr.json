@@ -1,0 +1,6 @@
+{
+    "home.HomePageContainer.welcomeMessage": "Bienvenue {otherNames} {lastName} !",
+    "home.HomePageContainer.messageTitle": "Avis",
+    "home.HomePageContainer.healthFacilityStatus": "Votre contrat d'hospitalisation expire le {date} : (Jours restants : {days})",
+    "home.HomePageContainer.noHealthFacilityAssigned": "L'utilisateur n'a aucun établissement de santé attribué et il n'y a aucune information sur la date d'expiration du contrat."
+  }
